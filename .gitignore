@@ -1,0 +1,7 @@
+
+# Ignore ZIP files
+nutricare-ai-flask.zip
+files.zip
+
+# Ignore backend data folder
+backend/data/
